@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(run)",
+      "Skill(run:*)",
+      "PowerShell(node --version 2>&1)",
+      "PowerShell(npx --version 2>&1)"
+    ]
+  }
+}
